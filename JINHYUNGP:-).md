@@ -4,4 +4,4 @@
 - VS Code, Anaconda, Python 환경설정
 
 # Week 2 
--
+- !(은섭이사진)
