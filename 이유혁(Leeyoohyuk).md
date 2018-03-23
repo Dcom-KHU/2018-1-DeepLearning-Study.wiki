@@ -4,5 +4,6 @@
 - VS Code, Anaconda, Python 환경설정
 
 # Week 2
+- Wiki 작성을 위한 Markdown 학습
 - Linear Regression 코드 분석
 - 질의응답
