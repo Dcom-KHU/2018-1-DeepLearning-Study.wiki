@@ -1,0 +1,13 @@
+# 2018-1-DeepLearning-Study
+
+2018-1 Deep Learning Study 활동 정리
+
+# 개요
+
+- [신은섭]()
+- [누구]()
+.
+.
+.
+
+
