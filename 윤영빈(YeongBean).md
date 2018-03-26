@@ -4,6 +4,7 @@
 - VS Code, Anaconda, Python 환경설정
 
 # Week 2
+- Naver AI hackaton 신청
 - git 사용법 숙지
 - python 문법 학습
 - Markdown code 문법 학습
