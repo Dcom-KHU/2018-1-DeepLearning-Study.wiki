@@ -7,3 +7,26 @@
 - Wiki 작성을 위한 Markdown 학습
 - Linear Regression 코드 분석
 - 질의응답
+
+# Week 3
+
+## 용어 정리  
+__로컬 옵티마__: 특정 지역(혹은 세트) 내에서 가장 최적의 솔루션을 찾는 것이다.
+__글로벌 옵티마__: 로컬과 반대로 전체 영역에서 가장 최적의 솔루션을 찾는 것
+
+__one-hot 인코딩__: 몇가지 분류 가능 데이터 : 범주형 변수, 머신러닝 에서
+각 변수의 범주형 변수가 해당하는 칸에 1을 그렇지 않은것에 0을
+대입하는 방법 ex)orm카드 생각하면 됨
+
+__옵티마이저__: 자동 최적화를 실행하는 프로그램, 컴파일시 동작
+구간 내에서 가장 최적의 값을 찾는데 쓰인다
+
+(loss function = cost function)
+
+- Git 개념 학습 위한 레슨 https://www.codecademy.com/learn/learn-git 완료 및
+Git및 Github의 정의와 이용법 강의
+
+- ![](https://user-images.githubusercontent.com/37439276/38093560-4f0b58e8-33a6-11e8-8dc1-6d71f0382174.png)
+
+- DNN 기초 학습
+
