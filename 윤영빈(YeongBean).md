@@ -9,3 +9,7 @@
 - python 문법 학습
 - Markdown code 문법 학습
 - Neural Network 분석및 이해
+
+# Week 3
+-One Hot Encoding : 확률이 제일 높은 하나를 1로 만들고 나머지를 0을 취함 
+Local Optima and Global Optima : Local Optima는 cost함수 중에서 전체 범위가 아닌 한정된 범위 안에서 cost가 가장 작은 것 / Global Optima는 cost함수의 전체 범위에서 cost가 가장 작은 것.
