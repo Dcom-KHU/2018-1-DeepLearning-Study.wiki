@@ -8,7 +8,7 @@
 - Linear Regression 코드 분석
 - tensorflow 제공 함수 설명
 # Week 3
-- * 용어정리
+-* 용어정리
 - Loss, Cost function의 정의와 쓰임 : Cost는 기대값과 Training Data들의 차이를 의미하며,  cost function은 이 cost 값을 반환하는 함수이다. 결과와 training data의 값의 차이를 알 수 있다.
 - Optimizer의 정의와 쓰임 : Cost가 가장 작은 값을 취하게 하도록 Data를 조작하여 Global Optima를 찾는 것. Training data에서 cost가 낮은 것을 찾게 해준다?
 - One Hot Encoding : 확률이 제일 높은 하나를 1로 만들고 나머지를 0을 취함
