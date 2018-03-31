@@ -18,6 +18,11 @@
 * MNIST 코드 심층 분석  
 # Week 4
 * DNN mnist 정확도 98%
+<img src="https://user-images.githubusercontent.com/30404630/38162638-da81a7c2-351f-11e8-8b58-d1afd965d84a.jpg" width="100%" height="100%">
 
-![텍스트](https://user-images.githubusercontent.com/30404630/38162638-da81a7c2-351f-11e8-8b58-d1afd965d84a.jpg){: width="50%" height="50%"}
 * DNN mnist 실패한 케이스 또는 시도한 케이스 5개 이상
+
+
+<img src="https://user-images.githubusercontent.com/30404630/38162642-e12a8d32-351f-11e8-9e7e-aa971248af15.jpg" width="50%" height="50%"><img src="https://user-images.githubusercontent.com/30404630/38162642-e12a8d32-351f-11e8-9e7e-aa971248af15.jpg" width="50%" height="50%">
+<img src="https://user-images.githubusercontent.com/30404630/38162647-e8af5074-351f-11e8-8c9f-75c5c6947272.jpg" width="50%" height="50%"><img src="https://user-images.githubusercontent.com/30404630/38162644-e30949b8-351f-11e8-8e40-f3e28e311e39.jpg" width="50%" height="50%">
+<img src="https://user-images.githubusercontent.com/30404630/38162648-ea6459a0-351f-11e8-9f2b-7e82c611f4cc.jpg" width="50%" height="50%">
