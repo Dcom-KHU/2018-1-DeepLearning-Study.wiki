@@ -19,6 +19,5 @@
 # Week 4
 * DNN mnist 정확도 98%
 
-
-![텍스트]("C:\Users\harin\Downloads\정확도 98%.jpg" “이미지이름”) 
+![텍스트](https://user-images.githubusercontent.com/30404630/38162638-da81a7c2-351f-11e8-8b58-d1afd965d84a.jpg){: width="50%" height="50%"}
 * DNN mnist 실패한 케이스 또는 시도한 케이스 5개 이상
