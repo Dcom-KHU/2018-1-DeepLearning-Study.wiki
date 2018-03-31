@@ -20,5 +20,5 @@
 * DNN mnist 정확도 98%
 
 
-![텍스트](C:\Users\harin\Downloads\정확도 98%.jpg “이미지이름”) 
+![텍스트]("C:\Users\harin\Downloads\정확도 98%.jpg" “이미지이름”) 
 * DNN mnist 실패한 케이스 또는 시도한 케이스 5개 이상
