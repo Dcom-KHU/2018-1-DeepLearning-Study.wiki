@@ -18,4 +18,5 @@
 * MNIST 코드 심층 분석  
 # Week 4
 * DNN mnist 정확도 98%
+  ![](C:\Users\harin\Downloads\정확도 98%)
 * DNN mnist 실패한 케이스 또는 시도한 케이스 5개 이상
