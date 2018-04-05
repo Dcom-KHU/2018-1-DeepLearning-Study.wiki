@@ -4,7 +4,7 @@
 - VS Code, Anaconda, Python 환경설정
 
 # Week 2
-naver ai hackathon 신청(떨어짐 놀랍게도)
-markdown 문법 학습(한글 문서보다 쉽다!)
-Tensorflow 기본 구조 학습 선언 및 그래프 설계, 학습 및 저장(진배형님이 잘 정리해주셨다!)
-DNN 기본 구조 학습(해주셨다!)
+- naver ai hackathon 신청(떨어짐 놀랍게도)
+- markdown 문법 학습(한글 문서보다 쉽다!)
+- Tensorflow 기본 구조 학습 선언 및 그래프 설계, 학습 및 저장(진배형님이 잘 정리해주셨다!)
+- DNN 기본 구조 학습(해주셨다!)
