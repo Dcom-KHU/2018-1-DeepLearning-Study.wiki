@@ -34,8 +34,24 @@ Git및 Github의 정의와 이용법 강의
 
 - MNIST 직접 컴파일 후, 여러 값들을 조정해 cost와 정확도를 측정하여 각 값의 기능에 관해 학습
 
-- ![]()
+- ![](https://user-images.githubusercontent.com/37439276/38435909-20118cf6-3a0e-11e8-9d12-61e4aaac6d85.PNG)
+성공한 케이스 - 정확도 약 97~8%이다.
+- ![](https://user-images.githubusercontent.com/37439276/38435911-2067402e-3a0e-11e8-8dd6-b24be69ed230.PNG)
+가중치 부분 256 -> 128 변경
+![](https://user-images.githubusercontent.com/37439276/38435912-20912290-3a0e-11e8-8891-8b868d644316.PNG)
 
-- batch_size : batch size는 stochastic Gradient Descent에서 데이터를 읽어 올 때
+- ![](https://user-images.githubusercontent.com/37439276/38435914-20cd858c-3a0e-11e8-90a0-132ac92d822a.PNG) epoch를 10번에서 3번으로 줄여보았다 결과는 ![](https://user-images.githubusercontent.com/37439276/38435915-20f7aec0-3a0e-11e8-81d9-0bb15695c411.PNG)
+
+- ![](https://user-images.githubusercontent.com/37439276/38435922-21a3ef00-3a0e-11e8-9fc1-55b829b32d35.PNG) 표준 편차를 0.01 에서 0.5로 늘려보았다. 결과는 ![](https://user-images.githubusercontent.com/37439276/38435923-21d48f7a-3a0e-11e8-8492-9525f730f52a.PNG)
+
+위의 세가지 변화를 주었을 때는 정확도 하락이 크지 않았다. 하지만 다음과 같이 learning rate를 0.01에서 0.5로 바꾸었을 때를 보면
+
+![](https://user-images.githubusercontent.com/37439276/38435920-217aea92-3a0e-11e8-973f-4b17173048d2.PNG)
+![](https://user-images.githubusercontent.com/37439276/38435919-21521ba8-3a0e-11e8-918e-6093824bcb0c.PNG)
+
+위와 같이 cost 값이 증가하고 정확도가 크게 떨어졌다. learning rate가 다른 값들에 비해 중요하다고 말 할 수는 없지만 영향은
+입증되었다. 그리고 이 결과 이미지에서는 ![](https://user-images.githubusercontent.com/37439276/38435918-21210978-3a0e-11e8-88ea-e921d1f2ba15.PNG) 이런 그림이 나타났다.
+
+- __용어:__ batch_size : batch size는 stochastic Gradient Descent에서 데이터를 읽어 올 때
 한 번에 읽어올 데이터의 갯수를 설정해주는 것이다. 결과적으로 모든 데이터를 얻어오는 것은 같지만
 이 사이즈에 따라 단위 계산 시간이 달라지며 총 계산시간에서도 차이가 날 수 있다.
