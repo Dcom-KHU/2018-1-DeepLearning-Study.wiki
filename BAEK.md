@@ -8,3 +8,8 @@
 - markdown 문법 학습(한글 문서보다 쉽다!)
 - Tensorflow 기본 구조 학습 선언 및 그래프 설계, 학습 및 저장(진배형님이 잘 정리해주셨다!)
 - DNN 기본 구조 학습(해주셨다!)
+
+# Week 3
+![](https://preview.ibb.co/mim4Px/123.png)
+
+5개의 MNIST 케이스 변화
