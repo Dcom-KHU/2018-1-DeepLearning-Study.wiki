@@ -17,3 +17,39 @@
 # Week 4
 - DNN 예제의 여러 부분들을 바꿔보며 학습이 되지 않는 경우 찾기
 ![실패작들](https://postfiles.pstatic.net/MjAxODAzMzFfMTY0/MDAxNTIyNDg5NDc4MjUz.2ST8cSRIZsxnuQhbfqQzGj9i_um2vq1UwHRpiQ2oL3og.qOPG1_6RNt1yqdMRr9_r17COO58LpALOZ5pA60-p1s8g.PNG.nogadahalf12/stddev%EB%A5%BC_100%EB%B0%B0_%EC%A4%84%EC%9D%B4%EA%B8%B0_-_%EB%B3%B5%EC%82%AC%EB%B3%B8.png?type=w773)
+
+# Week 5
+- W2 = tf.Variable(tf.random_normal([256, 256], stddev=0.01)) 에서
+random_normal : 정규분포
+stddev는 표준편차. 작을수록 작게 벌어진다
+
+- keep_prob 의 정확한 의미는 무엇인가요?
+drop out에서 keep_prob확률로 해당 노드를 끄겠다는 값이다
+
+- batch_size = 100
+total_batch = int(mnist.train.num_examples / batch_size)
+batch는 일괄로 가져올 데이터 갯수를 말한다.
+즉 batch_size = 100 은 100개만큼 데이터를 가져오겠다는거다.
+
+- gradient descent 함수의 문제점은... 옵티마이저가 w를 업데이트 하는 방식이 모든 데이터를 본 다음에 가장 최적의 길로 업데이트한다.
+문제는 느리다 그래서 스톡캐스틱 그라디언트는 몇개만 뽑아서 몇개만 보고 움직인다.
+배치는 전체중에 100개씩 보고 업데이트 시키게 짜는거다. 그래서 미니 배치를 쓴다는거다.
+
+- 토탈배치는 전체 데이터셋을 배치사이즈로 나눈거다
+
+- strmaxlen : 문자열의 길이가 기준보다 짧으면 0으로 패딩을 넣고 길면 짜른다.
+
+- 문자를 임베딩?
+임베딩 시킨다는건... 단어를 n개의 벡터차원에 뿌린다. 상관성이 가까운 단어들은 가까이 모인다.
+ char_embedding = tf.get_variable('char_embedding', [character_size, config.embedding])을 지나면 2차원으로 임베딩된다
+
+- l2_conv = tf.layers.conv2d(embedded, 256, [2, config.embedding], activation=tf.nn.relu)
+    print("l2", l2_conv.shape)
+    l2_pool = tf.layers.max_pooling2d(l2_conv, [character_size-2+1, 1], strides=(1,1))
+    print("l2 pool", l2_pool.shape)
+단어를 2개씩 보고 특징을 추출한다.
+
+- dense : NLP 기본 DNN
+
+
+
