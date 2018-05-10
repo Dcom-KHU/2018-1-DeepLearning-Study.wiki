@@ -51,7 +51,7 @@ batch는 일괄로 가져올 데이터 갯수를 말한다.
 
 - dense : NLP 기본 DNN
 
-#Week8
+# Week7
 -cat vs dog in kaggle 모델 만들기
 ![테스트](https://postfiles.pstatic.net/MjAxODA1MTFfMTE2/MDAxNTI1OTcwMjUwNjA2.XvbjGywKyhckfrfI2MlS69AJNNZJHaKSn8SDLt586fUg.M2N6T_R9f76gBGHrkpApmZlat0-rMkNlxOdwFG2429Ag.JPEG.nogadahalf12/%ED%85%8C%EC%8A%A4%ED%8A%B8.jpg?type=w773)
 
