@@ -16,3 +16,11 @@
 ![](https://preview.ibb.co/mim4Px/123.png)
 
 5개의 MNIST 케이스 변화
+
+# Week 5 , 6
+학부 시험 기간
+
+# Week 7
+![](https://preview.ibb.co/m3eYVd/02.png)
+
+CNN Cat vs Dog Network 결과
