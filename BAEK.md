@@ -10,6 +10,9 @@
 - DNN 기본 구조 학습(해주셨다!)
 
 # Week 3
+[git slide] https://www.slideshare.net/BaekJiwon1/git-n-git-hub
+
+# Week 4
 ![](https://preview.ibb.co/mim4Px/123.png)
 
 5개의 MNIST 케이스 변화
