@@ -52,7 +52,17 @@ batch는 일괄로 가져올 데이터 갯수를 말한다.
 - dense : NLP 기본 DNN
 
 # Week7
--cat vs dog in kaggle 모델 만들기
+- cat vs dog in kaggle 모델 만들기
 ![테스트](https://postfiles.pstatic.net/MjAxODA1MTFfMTE2/MDAxNTI1OTcwMjUwNjA2.XvbjGywKyhckfrfI2MlS69AJNNZJHaKSn8SDLt586fUg.M2N6T_R9f76gBGHrkpApmZlat0-rMkNlxOdwFG2429Ag.JPEG.nogadahalf12/%ED%85%8C%EC%8A%A4%ED%8A%B8.jpg?type=w773)
+
+# Week8
+- cat vs dog in kaggle 모델 수정 및 학습시키기
+- 학습중
+![training  progress](https://postfiles.pstatic.net/MjAxODA1MTRfMjkx/MDAxNTI2MjI0NDg4OTUy.QWslDRutqsoBOLjZ3tCf7YSGMDptTGczfokjni5KdTAg.uccSEkjTMywbGghlJq2xZ6z7rvqNuWdDhifgpPyuADIg.PNG.nogadahalf12/100%ED%94%84%EB%A1%9C2.png?type=w773)
+- 학습 결과
+![training result](https://postfiles.pstatic.net/MjAxODA1MTRfMjE2/MDAxNTI2MjI0NTAwNDk4.KN-H1yomMXFi-LMkOx3pEJ2Q-Nso9iKgYlLPQicD7gEg.A5LbGr3Bx_EbTPVWxJiSlw2aZnTyg_Tgc3R98MsZNP4g.PNG.nogadahalf12/%EA%B2%B0%EA%B3%BC.png?type=w773)
+- << 고찰 >>
+- Max Step = 10000 인데 6100번쯤 돌리니까 컴터가 꺼져버렸다.
+- 지금의 컴터는 돌리는데 시간이 너무 오래 걸린다. 좀 더 빨리 돌릴 수 있는 모델을 찾아봐야 겠다.
 
 
