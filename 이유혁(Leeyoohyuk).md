@@ -55,3 +55,9 @@ Git및 Github의 정의와 이용법 강의
 - __용어:__ batch_size : batch size는 stochastic Gradient Descent에서 데이터를 읽어 올 때
 한 번에 읽어올 데이터의 갯수를 설정해주는 것이다. 결과적으로 모든 데이터를 얻어오는 것은 같지만
 이 사이즈에 따라 단위 계산 시간이 달라지며 총 계산시간에서도 차이가 날 수 있다.
+
+# Week 6 ~ 7
+- CNN Tutorial 본인의 Cat vs Dogs 만들어보기
+다음의 코드를 변경하여 정확도가 97% 이상이 나오도록 한다.
+
+![](https://github.com/Leeyoohyuk/2018-1-DeepLearning-Study/blob/master/%EC%BA%A1%EC%B2%98.PNG?raw=true)
