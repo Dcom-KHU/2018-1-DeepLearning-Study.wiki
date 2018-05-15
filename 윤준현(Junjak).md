@@ -31,3 +31,4 @@
 # Week 8
 - week7에서 만든 모델에서 batch size를 32->64, fully connected layer 3->4, fully connected input size 512->768, convolution_layer 5->6, learning rate 0.0005->0.001로 변경
 - test set(개, 고양이 각각 2500장씩)으로 1000번 돌린 결과 정확도 96.7%, 이전 보다 2% 정확도 상승
+[<img src="https://user-images.githubusercontent.com/30404630/40068079-b1df55a2-58a2-11e8-8353-2953851e0432.png" width="50%" height="50%">](https://user-images.githubusercontent.com/30404630/40068079-b1df55a2-58a2-11e8-8353-2953851e0432.png)
