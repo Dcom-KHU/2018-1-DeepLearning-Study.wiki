@@ -65,4 +65,9 @@ batch는 일괄로 가져올 데이터 갯수를 말한다.
 - Max Step = 10000 인데 6100번쯤 돌리니까 컴터가 꺼져버렸다.
 - 지금의 컴터는 돌리는데 시간이 너무 오래 걸린다. 좀 더 빨리 돌릴 수 있는 모델을 찾아봐야 겠다.
 
+- 10000번 돌리니까 좀 낫다
+![10000training](https://postfiles.pstatic.net/MjAxODA1MThfMTA4/MDAxNTI2NTc5MjcwMjgw.GCc3c5uaDrwI81wzIX2--nJWxJAat_2Y6pUqXCCHKakg.liQuZXB_TcamFz4E2jJz6Yd_LVZSmG43sNnLjLYrO8Ug.PNG.nogadahalf12/%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8B%9D_%EA%B2%B0%EA%B3%BC.png?type=w773)
+
+
+
 
