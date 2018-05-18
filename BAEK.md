@@ -24,3 +24,6 @@
 ![](https://preview.ibb.co/m3eYVd/02.png)
 
 CNN Cat vs Dog Network 결과
+
+# Week 8
+[strides n padding slide]https://www.slideshare.net/BaekJiwon1/strides-n-padding
