@@ -55,7 +55,7 @@ batch는 일괄로 가져올 데이터 갯수를 말한다.
 - cat vs dog in kaggle 모델 만들기
 ![테스트](https://postfiles.pstatic.net/MjAxODA1MTFfMTE2/MDAxNTI1OTcwMjUwNjA2.XvbjGywKyhckfrfI2MlS69AJNNZJHaKSn8SDLt586fUg.M2N6T_R9f76gBGHrkpApmZlat0-rMkNlxOdwFG2429Ag.JPEG.nogadahalf12/%ED%85%8C%EC%8A%A4%ED%8A%B8.jpg?type=w773)
 
-# Week8
+# Week7
 - cat vs dog in kaggle 모델 수정 및 학습시키기
 - 학습중
 ![training  progress](https://postfiles.pstatic.net/MjAxODA1MTRfMjkx/MDAxNTI2MjI0NDg4OTUy.QWslDRutqsoBOLjZ3tCf7YSGMDptTGczfokjni5KdTAg.uccSEkjTMywbGghlJq2xZ6z7rvqNuWdDhifgpPyuADIg.PNG.nogadahalf12/100%ED%94%84%EB%A1%9C2.png?type=w773)
@@ -69,5 +69,11 @@ batch는 일괄로 가져올 데이터 갯수를 말한다.
 ![10000training](https://postfiles.pstatic.net/MjAxODA1MThfMTA4/MDAxNTI2NTc5MjcwMjgw.GCc3c5uaDrwI81wzIX2--nJWxJAat_2Y6pUqXCCHKakg.liQuZXB_TcamFz4E2jJz6Yd_LVZSmG43sNnLjLYrO8Ug.PNG.nogadahalf12/%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8B%9D_%EA%B2%B0%EA%B3%BC.png?type=w773)
 
 
+# week8
+
+![loss graph](https://postfiles.pstatic.net/MjAxODA1MjVfMTc5/MDAxNTI3MTc5ODEzNzIy.FppjhjmBuOqeEcvflKpSjXVaGnGDF-PnRUAJB_dLcM0g.rZPrXdiKfAp3Te--r-j5gI0axcUgiOHVLk5FwERLn3gg.PNG.nogadahalf12/%EB%A1%9C%EC%8A%A4%EA%B7%B8%EB%9E%98%ED%94%84.png?type=w773)
+- loss graph다
 
 
+![accuracy graph](https://postfiles.pstatic.net/MjAxODA1MjVfMTYg/MDAxNTI3MTc5ODEzNDQ5.nl5QmGmSiv40dAsIUpzrTwQYIep2oxpY1-ZmDoM7hugg.11I04a7m3x8NlIBIs058m-lv0B9lOKlFkD6CWtfQ7_8g.PNG.nogadahalf12/%EC%96%B4%ED%81%90%EB%A0%88%EC%8B%9C%EA%B7%B8%EB%9E%98%ED%94%84.png?type=w773)
+- accuracy graph다
