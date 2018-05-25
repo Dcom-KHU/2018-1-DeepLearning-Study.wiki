@@ -26,8 +26,9 @@
 [<img src="https://user-images.githubusercontent.com/30404630/38162642-e12a8d32-351f-11e8-9e7e-aa971248af15.jpg" width="50%" height="50%">](https://user-images.githubusercontent.com/30404630/38162641-e05b0382-351f-11e8-853c-a4045155a394.jpg)[<img src="https://user-images.githubusercontent.com/30404630/38162642-e12a8d32-351f-11e8-9e7e-aa971248af15.jpg" width="50%" height="50%">](https://user-images.githubusercontent.com/30404630/38162642-e12a8d32-351f-11e8-9e7e-aa971248af15.jpg)
 [<img src="https://user-images.githubusercontent.com/30404630/38162647-e8af5074-351f-11e8-8c9f-75c5c6947272.jpg" width="50%" height="50%">](https://user-images.githubusercontent.com/30404630/38162644-e30949b8-351f-11e8-8e40-f3e28e311e39.jpg)[<img src="https://user-images.githubusercontent.com/30404630/38162644-e30949b8-351f-11e8-8e40-f3e28e311e39.jpg" width="50%" height="50%">](https://user-images.githubusercontent.com/30404630/38162647-e8af5074-351f-11e8-8c9f-75c5c6947272.jpg)
 [<img src="https://user-images.githubusercontent.com/30404630/38162648-ea6459a0-351f-11e8-9f2b-7e82c611f4cc.jpg" width="50%" height="50%">](https://user-images.githubusercontent.com/30404630/38162648-ea6459a0-351f-11e8-9f2b-7e82c611f4cc.jpg)
+# Week 5
 
-# Week 7
+# Week 6
 - cat_vs_dog CNN model 완성
 - test set(개, 고양이 각각 2500장씩)으로 1000번 돌린 결과 정확도 약 정확도 94% 
 
@@ -36,9 +37,16 @@
 - 모델을 살짝 변경하니 갑자기 loss가 0.7에서 정체됨, 원인 분석 중
 [<img src="https://user-images.githubusercontent.com/30404630/40068074-afd44cc2-58a2-11e8-9f89-9f50b0051ce7.jpg" width="70%" height="70%">](https://user-images.githubusercontent.com/30404630/40068074-afd44cc2-58a2-11e8-9f89-9f50b0051ce7.jpg)
 
-# Week 8
+# Week 7
 - week7의 loss가 내려가지 않는 문제가 갑자기 나타나지 않음.
 - week7에서 만든 모델에서 batch size를 32->64, fully connected layer 3->4, fully connected input size 512->768, convolution_layer 5->6, learning rate 0.0005->0.001로 변경
 - test set(개, 고양이 각각 2500장씩)으로 1000번 돌린 결과 정확도 96.7%, 이전 보다 2% 정확도 상승
-
 [<img src="https://user-images.githubusercontent.com/30404630/40068079-b1df55a2-58a2-11e8-8353-2953851e0432.png" width="80%" height="80%">](https://user-images.githubusercontent.com/30404630/40068079-b1df55a2-58a2-11e8-8353-2953851e0432.png)
+- test set은 한 번만 돌려야 한다는 것을 깨달음.
+- batch size 128, fully connected layer 4->5, fully connected input size 768->1024로 변경
+- 30,000 step 진행한 train model에 test set을 한 번 돌린 결과 78~82%의 정확도가 나왔음
+# Week 8
+- VGG 논문 분석
+- 
+- TensorBoard 이용
+# Week 9
