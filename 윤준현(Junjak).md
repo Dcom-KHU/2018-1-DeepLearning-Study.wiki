@@ -27,7 +27,9 @@
 [<img src="https://user-images.githubusercontent.com/30404630/38162647-e8af5074-351f-11e8-8c9f-75c5c6947272.jpg" width="50%" height="50%">](https://user-images.githubusercontent.com/30404630/38162644-e30949b8-351f-11e8-8e40-f3e28e311e39.jpg)[<img src="https://user-images.githubusercontent.com/30404630/38162644-e30949b8-351f-11e8-8e40-f3e28e311e39.jpg" width="50%" height="50%">](https://user-images.githubusercontent.com/30404630/38162647-e8af5074-351f-11e8-8c9f-75c5c6947272.jpg)
 [<img src="https://user-images.githubusercontent.com/30404630/38162648-ea6459a0-351f-11e8-9f2b-7e82c611f4cc.jpg" width="50%" height="50%">](https://user-images.githubusercontent.com/30404630/38162648-ea6459a0-351f-11e8-9f2b-7e82c611f4cc.jpg)
 # Week 5
-
+- git 실슴(local repository 생성, remote repository 연결, git 기초 문법 학습 등)
+- 교통 공모전 아이디어 회의
+- CNN 원리 및 모델 구조 학습
 # Week 6
 - cat_vs_dog CNN model 완성
 - test set(개, 고양이 각각 2500장씩)으로 1000번 돌린 결과 정확도 약 정확도 94% 
