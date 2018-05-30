@@ -53,4 +53,10 @@
 [<img src="https://user-images.githubusercontent.com/30404630/40715241-e2666de8-643f-11e8-9c87-9fdf5f43aeea.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715241-e2666de8-643f-11e8-9c87-9fdf5f43aeea.png)
 # Week 9
  - tf.layer로 vgg16 구현
-   - ㅇㅇ
+   - activation 함수를 relu로 돌려보니까 loss가 0.69에서 더 이상 떨어지지 않음(batch 16, step 2만)
+   - learning rate를 수정해보아도 결과는 변함없음(1e-5, 1e-4, 5e-4, 1e-3, 5e-3)
+[<img src="https://user-images.githubusercontent.com/30404630/40715975-62b27120-6442-11e8-9d88-8432548e4fc1.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715975-62b27120-6442-11e8-9d88-8432548e4fc1.png)
+   - activation 함수를 sgd momentum으로 변경하고 learning rate를 3e-3으로 변경
+   - 결과가 비교적 잘 나옴, vgg가 아닌 week8에서 구현한 모델보다 loss가 많이 왔다갔다하는 것을 알 수 있음.
+     - hyper paramete - step:20,000, batch_size:16, image_size:192*192, learning rate:3e-3, activation function:sgd momentum
+[<img src="https://user-images.githubusercontent.com/30404630/40715915-2ae4af06-6442-11e8-8f38-86c027e0ca89.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715915-2ae4af06-6442-11e8-8f38-86c027e0ca89.png)
