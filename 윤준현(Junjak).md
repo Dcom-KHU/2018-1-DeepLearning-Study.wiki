@@ -62,6 +62,7 @@
 [<img src="https://user-images.githubusercontent.com/30404630/40715918-2c1ea4f8-6442-11e8-8863-41bf2dabd3bd.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715918-2c1ea4f8-6442-11e8-8863-41bf2dabd3bd.png)
 [<img src="https://user-images.githubusercontent.com/30404630/40715915-2ae4af06-6442-11e8-8f38-86c027e0ca89.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715915-2ae4af06-6442-11e8-8f38-86c027e0ca89.png)
    - evaluation 결과 - 20번 loss 평균 : 0.76, accuracy 평균 : 81.56% 아래 사진은 evaluation 결과 5개를 예시로 
+
 [<img src="https://user-images.githubusercontent.com/30404630/40715941-3ccb0dbe-6442-11e8-8e86-cfd96744a45e.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715941-3ccb0dbe-6442-11e8-8e86-cfd96744a45e.png)
 [<img src="https://user-images.githubusercontent.com/30404630/40715946-42654a82-6442-11e8-9bad-91ac00b68b25.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715946-42654a82-6442-11e8-9bad-91ac00b68b25.png)
 [<img src="https://user-images.githubusercontent.com/30404630/40715947-428cd87c-6442-11e8-8880-bb1062bc2df5.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715947-428cd87c-6442-11e8-8880-bb1062bc2df5.png)
@@ -72,10 +73,10 @@
  - vgg16 tensorboard 나타내기
 
 [<img src="https://user-images.githubusercontent.com/30404630/40715923-2f59bbf8-6442-11e8-95ef-047aa61d0372.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715923-2f59bbf8-6442-11e8-95ef-047aa61d0372.png)
-   - train accuracy graph
+    - train accuracy graph
 
 [<img src="https://user-images.githubusercontent.com/30404630/40715934-37118ca4-6442-11e8-842f-1c2040859403.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715934-37118ca4-6442-11e8-842f-1c2040859403.png)
-   - train loss graph
+    - train loss graph
 
 [<img src="https://user-images.githubusercontent.com/30404630/40715935-3818c5d6-6442-11e8-931c-c56fae48d337.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715935-3818c5d6-6442-11e8-931c-c56fae48d337.png)
  - tensorboard image 나타내기
