@@ -53,4 +53,4 @@
 [<img src="https://user-images.githubusercontent.com/30404630/40715241-e2666de8-643f-11e8-9c87-9fdf5f43aeea.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715241-e2666de8-643f-11e8-9c87-9fdf5f43aeea.png)
 # Week 9
  - tf.layer로 vgg16 구현
- --ㅇ 
+   - ㅇㅇ
