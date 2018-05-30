@@ -46,7 +46,8 @@
 - batch size 128, fully connected layer 4->5, fully connected input size 768->1024로 변경
 - 30,000 step 진행한 train model에 test set을 한 번 돌린 결과 78~82%의 정확도가 나왔음
 # Week 8
-- VGG 논문 분석
-- 
+- VGG16 논문 분석
+- GoogleNet, inception 모듈 분석
 - TensorBoard 이용
+[<img src="https://user-images.githubusercontent.com/30404630/40715241-e2666de8-643f-11e8-9c87-9fdf5f43aeea.png" width="80%" height="80%">](https://user-images.githubusercontent.com/30404630/40715241-e2666de8-643f-11e8-9c87-9fdf5f43aeea.png)
 # Week 9
