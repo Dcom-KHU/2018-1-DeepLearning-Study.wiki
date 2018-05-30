@@ -73,6 +73,9 @@
 
 [<img src="https://user-images.githubusercontent.com/30404630/40715923-2f59bbf8-6442-11e8-95ef-047aa61d0372.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715923-2f59bbf8-6442-11e8-95ef-047aa61d0372.png)
    - train accuracy graph
+
 [<img src="https://user-images.githubusercontent.com/30404630/40715934-37118ca4-6442-11e8-842f-1c2040859403.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715934-37118ca4-6442-11e8-842f-1c2040859403.png)
    - train loss graph
+
 [<img src="https://user-images.githubusercontent.com/30404630/40715935-3818c5d6-6442-11e8-931c-c56fae48d337.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715935-3818c5d6-6442-11e8-931c-c56fae48d337.png)
+ - tensorboard image 나타내기
