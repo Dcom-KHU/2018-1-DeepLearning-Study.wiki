@@ -70,6 +70,9 @@
      - train 만큼 결과가 좋지 못했음
      - 원인은 메모리 문제 때문에 vgg16의 논문과 달리 image size를 192x192, batch_size를 16으로 설정했기 때문이지 않나...하고(논문 image size : 224x224, batch size : 256)
  - vgg16 tensorboard 나타내기
+
 [<img src="https://user-images.githubusercontent.com/30404630/40715923-2f59bbf8-6442-11e8-95ef-047aa61d0372.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715923-2f59bbf8-6442-11e8-95ef-047aa61d0372.png)
+   - train accuracy graph
 [<img src="https://user-images.githubusercontent.com/30404630/40715934-37118ca4-6442-11e8-842f-1c2040859403.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715934-37118ca4-6442-11e8-842f-1c2040859403.png)
+   - train loss graph
 [<img src="https://user-images.githubusercontent.com/30404630/40715935-3818c5d6-6442-11e8-931c-c56fae48d337.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715935-3818c5d6-6442-11e8-931c-c56fae48d337.png)
