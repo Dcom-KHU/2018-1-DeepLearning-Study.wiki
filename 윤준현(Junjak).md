@@ -59,4 +59,14 @@
    - activation 함수를 sgd momentum으로 변경하고 learning rate를 3e-3으로 변경
    - 결과가 비교적 잘 나옴, vgg가 아닌 week8에서 구현한 모델보다 loss가 많이 왔다갔다하는 것을 알 수 있음.
      - hyper paramete - step:20,000, batch_size:16, image_size:192*192, learning rate:3e-3, activation function:sgd momentum
+[<img src="https://user-images.githubusercontent.com/30404630/40715918-2c1ea4f8-6442-11e8-8863-41bf2dabd3bd.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715918-2c1ea4f8-6442-11e8-8863-41bf2dabd3bd.png)
 [<img src="https://user-images.githubusercontent.com/30404630/40715915-2ae4af06-6442-11e8-8f38-86c027e0ca89.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715915-2ae4af06-6442-11e8-8f38-86c027e0ca89.png)
+   - evaluation 결과 - 20번 loss 평균 : 0.76, accuracy 평균 : 81.56% 아래 사진은 evaluation 결과 5개를 예시로 
+[<img src="https://user-images.githubusercontent.com/30404630/40715941-3ccb0dbe-6442-11e8-8e86-cfd96744a45e.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715941-3ccb0dbe-6442-11e8-8e86-cfd96744a45e.png)
+[<img src="https://user-images.githubusercontent.com/30404630/40715946-42654a82-6442-11e8-9bad-91ac00b68b25.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715946-42654a82-6442-11e8-9bad-91ac00b68b25.png)
+[<img src="https://user-images.githubusercontent.com/30404630/40715947-428cd87c-6442-11e8-8880-bb1062bc2df5.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715947-428cd87c-6442-11e8-8880-bb1062bc2df5.png)
+[<img src="https://user-images.githubusercontent.com/30404630/40715948-42b4d58e-6442-11e8-88b8-1670ad641144.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715948-42b4d58e-6442-11e8-88b8-1670ad641144.png)
+[<img src="https://user-images.githubusercontent.com/30404630/40715943-40036210-6442-11e8-9b24-38ef5a73df81.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715943-40036210-6442-11e8-9b24-38ef5a73df81.png)
+     - train 만큼 결과가 좋지 못했음
+     - 원인은 메모리 문제 때문에 vgg16의 논문과 달리 image size를 192*192, batch_size를 16으로 설정했기 때문이지 않나...하고(논문 image size : 224*224, batch size : 256)
+ - vgg16 tensorboard 나타내기
