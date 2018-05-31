@@ -77,3 +77,14 @@ batch는 일괄로 가져올 데이터 갯수를 말한다.
 
 ![accuracy graph](https://postfiles.pstatic.net/MjAxODA1MjVfMTYg/MDAxNTI3MTc5ODEzNDQ5.nl5QmGmSiv40dAsIUpzrTwQYIep2oxpY1-ZmDoM7hugg.11I04a7m3x8NlIBIs058m-lv0B9lOKlFkD6CWtfQ7_8g.PNG.nogadahalf12/%EC%96%B4%ED%81%90%EB%A0%88%EC%8B%9C%EA%B7%B8%EB%9E%98%ED%94%84.png?type=w773)
 - accuracy graph다
+
+# week9
+
+![vgg16 build](https://postfiles.pstatic.net/MjAxODA1MzFfMjg2/MDAxNTI3NzcyNzI1OTIw.O2ZcFQeeTRlmL5TEI6S7gvkhYXIyvYHj9mty3cnbDlEg.TI5cYW7FpaCyeSPLJ6yCKckspV2tD46Sv7VsYNIMoo4g.PNG.nogadahalf12/vgg16.png?type=w773)
+- VGG16을 구현해 보았다
+
+![loss is not decrease well](https://postfiles.pstatic.net/MjAxODA1MzFfMjQy/MDAxNTI3NzcyOTE2NTQ0.HFfT1fBpkCdLMlJ7NjwOzRTsZMjiF2WCW1pR3nzzPnUg.rLcBh1DNOa0LkIZSBn6bvkbL19gVh9C3_aHbzffp4Qwg.PNG.nogadahalf12/vgg16_loss.png?type=w773)
+- learning rate를0.00001로 했더니 loss가 잘 줄어들지 않았다.
+
+- 이전에 구현했던 CNN보다 학습속도도 느리고 학습률도 별로 좋지 않았다 (?)
+- 컴퓨터 사양에 맞춰 학습을 충분히 돌릴 수 있을만큼 이미지 사이즈를 줄였더니 (220*220 -> 128*128) 학습이 너무 안되는것 같다.
