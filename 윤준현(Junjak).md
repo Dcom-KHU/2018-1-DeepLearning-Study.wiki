@@ -71,6 +71,9 @@
 [<img src="https://user-images.githubusercontent.com/30404630/40715943-40036210-6442-11e8-9b24-38ef5a73df81.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715943-40036210-6442-11e8-9b24-38ef5a73df81.png)  
      - train 만큼 결과가 좋지 못했음
      - 원인은 메모리 문제 때문에 vgg16의 논문과 달리 image size를 192x192, batch_size를 16으로 설정했기 때문이지 않나...하고(논문 image size : 224x224, batch size : 256)
+     - image size 224*224, batch size 32로 변경, 4k step learning rate 5e-3, 8k step learning rate 1e-5로 train 후 10회 evaluation 평균 결과 : loss 0.49, accuracy : 88.75%  
+[<img src="https://user-images.githubusercontent.com/30404630/40773459-ea9f8378-64fd-11e8-898a-4b1e5eecefb7.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40773459-ea9f8378-64fd-11e8-898a-4b1e5eecefb7.png)  
+
  - vgg16 tensorboard 나타내기  
 [<img src="https://user-images.githubusercontent.com/30404630/40715923-2f59bbf8-6442-11e8-95ef-047aa61d0372.png" width="60%" height="60%">](https://user-images.githubusercontent.com/30404630/40715923-2f59bbf8-6442-11e8-95ef-047aa61d0372.png)  
     - train accuracy graph  
