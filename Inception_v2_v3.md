@@ -20,7 +20,9 @@ https://arxiv.org/pdf/1512.00567.pdf
 @김유민
 
 ### 3. Factorizing Convolutions with Large Filter Size
-@박진형
+#### 3-1.
+#### 3-2.
+@이유혁
 
 ### 4. Utility of Auxiliary Classifiers
 @윤영빈
@@ -29,13 +31,13 @@ https://arxiv.org/pdf/1512.00567.pdf
 @윤영빈
 
 ### 6. Inception-v2
-@이유혁
+@박진형
 
 ### 7. Model Regularization via Label Smoothing
-@이유혁
+@박진형
 
 ### 8. Training Methodology
-@이유혁
+@박진형
 
 ### 9. Performance on Lower Resolution Input
 @신은섭
