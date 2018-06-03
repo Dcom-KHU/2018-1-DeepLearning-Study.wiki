@@ -29,13 +29,13 @@ https://arxiv.org/pdf/1512.00567.pdf
 @윤영빈
 
 ### 6. Inception-v2
-@백지원
+@이유혁
 
 ### 7. Model Regularization via Label Smoothing
-@백지원
+@이유혁
 
 ### 8. Training Methodology
-@백지원
+@이유혁
 
 ### 9. Performance on Lower Resolution Input
 @신은섭
