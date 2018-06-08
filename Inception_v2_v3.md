@@ -83,5 +83,21 @@ the receptive field varies, but the computational cost is constant.
 ### 10. Experimental Results and Comparisons
 @신은섭
 
+표3은 우리가 제안한 모델의 실험 결과를 나타냅니다.
+
+| Network | Top-1<br>Error | Top-5<br>Error | Cost<br>Bn Ops |
+| --- | --- | --- | --- |
+| GoogLeNet[20] | 29% | 9.2% | 1.5 |
+| BN-GoogLeNet | 26.8% | - | **1.5** |
+| BN-Inception | 25.2% | 7.8% | 2.0 |
+| Inception-v2 | 23.4% | - | 3.8 |
+| Inception-v2<br>RMSProp | 23.1% | 6.3% | 3.8 | 
+| Inception-v2<br>Label Smoothing | 22.8% | 6.1% | 3.8 | 
+| Inception-v2<br>Factorized 7 x 7 | 21.6% | 5.8% | 4.8 |
+| Inception-v2<br>BN-auxiliary | **21.2%** | **5.6%** | 4.8 | 
+
+> Table 3. Single crop experimental results comparing the cumulative effects on the various contributing factors. We compare our numbers with the best published single-crop inference for Ioffe at al [7]. For the “Inception-v2” lines, the changes are cumulative and each subsequent line includes the new change in addition to
+the previous ones. The last line is referring to all the changes is what we refer to as “Inception-v3” below. Unfortunately, He etal [6] reports the only 10-crop evaluation results, but not single crop results, which is reported in the Table 4 below.
+
 ### 11. Conclusions
 @신은섭
