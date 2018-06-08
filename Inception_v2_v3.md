@@ -84,6 +84,10 @@ the receptive field varies, but the computational cost is constant.
 @신은섭
 
 표3은 우리가 제안한 모델의 실험 결과를 나타냅니다.
+각 Inception-v2는 위 줄에서 실행한 모델에서 추가된 변화를 제목으로 써놓았습니다. 
+Label Smoothing은 Section7에서 설명하였습니다.
+Factorized 7 x 7은 첫 7 x 7 레이어의 펙토라이징을 3 x 3으로 변환 한 것입니다.
+BN-auxiliary는 auxiliary classifier에서 Convolution에서 뿐만 아니라 Fully Connected Layer에도 BN을 적용한 것입니다.
 
 | Network | Top-1<br>Error | Top-5<br>Error | Cost<br>Bn Ops |
 | --- | --- | --- | --- |
@@ -109,8 +113,54 @@ the previous ones. The last line is referring to all the changes is what we refe
 | PReLU [6] | - | 21.59% | 5.71% |
 | Inception-v3 | 12 | 19.47% | 4.48%|
 | Inception-v3 | 144 | **18.77%** | **4.2%** |
+
+모든 검증은 ILSVRC-2012의 48238 non-blacklisted를 사용하였다. ([16]) 
+
 > Table 4. Single-model, multi-crop experimental results comparing the cumulative effects on the various contributing factors. We compare our numbers with the best published single-model inference
 results on the ILSVRC 2012 classification benchmark.
 
+| Network Models | Evaluated | Crops<br>Evaluated | Top-1<br>Error | Top-5<br>Error | 
+| --- | --- | --- | --- | --- |
+| VGGNet [18] | 2 | - | 23.7% | 6.8% |
+| GoogLeNet [20] | 7 | 144 | - | 6.67% |
+| PReLU [6] | - | - | - | 4.94% |
+| BN-Inception [7] | 6 | 144 | 20.1% | 4.9% |
+| Inception-v3 | 4 | 144 | 17.2% | 3.58%∗ |
+
+> Table 5. Ensemble evaluation results comparing multi-model, multi-crop reported results. Our numbers are compared with the best published ensemble inference results on the ILSVRC 2012 classification benchmark. ∗All results, but the top-5 ensemble result reported are on the validation set. The ensemble yielded 3.46% top-5 error on the validation set 
+
 ### 11. Conclusions
 @신은섭
+
+Convolution Networks 를 scale up하기 위한 몇가지 방법과 Inception Model을 제시하였다.
+이 방법을 사용하면 높은 퍼모먼스와 낮은 계산 비용과 간단하면서, 일체화된 아키텍쳐을 구현할 수 있다.
+Inception-v3의 top-1 error은 21.2%, top-5 error은 5.6% 가나와 **single crop**부문에서 state-of-art한 성능을 내었다.
+신경망 내부의 Convolution의 공격적인 차원 감소 통해 고품질을 유지하면서 상대적으로 낮은 계산 비용을 내기 위한 연구를 진행하였다.
+
+### Reference
+[1] M. Abadi, A. Agarwal, P. Barham, E. Brevdo, Z. Chen, C. Citro, G. S. Corrado, A. Davis, J. Dean, M. Devin, S. Ghemawat, I. Goodfellow, A. Harp, G. Irving, M. Isard, Y. Jia, R. Jozefowicz, L. Kaiser, M. Kudlur, J. Levenberg, D. Mane,´ R. Monga, S. Moore, D. Murray, C. Olah, M. Schuster, J. Shlens, B. Steiner, I. Sutskever, K. Talwar, P. Tucker, V. Vanhoucke, V. Vasudevan, F. Viegas, O. Vinyals, P. War- ´ den, M. Wattenberg, M. Wicke, Y. Yu, and X. Zheng. TensorFlow: Large-scale machine learning on heterogeneous systems, 2015. Software available from tensorflow.org.
+[2] W. Chen, J. T. Wilson, S. Tyree, K. Q. Weinberger, and Y. Chen. Compressing neural networks with the hashing
+trick. In Proceedings of The 32nd International Conference on Machine Learning, 2015.
+[3] C. Dong, C. C. Loy, K. He, and X. Tang. Learning a deep convolutional network for image super-resolution. In Computer Vision–ECCV 2014, pages 184–199. Springer, 2014.
+[4] D. Erhan, C. Szegedy, A. Toshev, and D. Anguelov. Scalable object detection using deep neural networks. In Computer Vision and Pattern Recognition (CVPR), 2014 IEEE Conference on, pages 2155–2162. IEEE, 2014.
+[5] R. Girshick, J. Donahue, T. Darrell, and J. Malik. Rich feature hierarchies for accurate object detection and semantic segmentation. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2014.
+[6] K. He, X. Zhang, S. Ren, and J. Sun. Delving deep into rectifiers: Surpassing human-level performance on imagenet classification. arXiv preprint arXiv:1502.01852, 2015.
+[7] S. Ioffe and C. Szegedy. Batch normalization: Accelerating deep network training by reducing internal covariate shift. In Proceedings of The 32nd International Conference on Machine Learning, pages 448–456, 2015.
+[8] A. Karpathy, G. Toderici, S. Shetty, T. Leung, R. Sukthankar, and L. Fei-Fei. Large-scale video classification with convolutional neural networks. In Computer Vision and Pattern
+Recognition (CVPR), 2014 IEEE Conference on, pages 1725–1732. IEEE, 2014.
+[9] A. Krizhevsky, I. Sutskever, and G. E. Hinton. Imagenet classification with deep convolutional neural networks. In Advances in neural information processing systems, pages 1097–1105, 2012.
+[10] A. Lavin. Fast algorithms for convolutional neural networks. arXiv preprint arXiv:1509.09308, 2015.
+[11] C.-Y. Lee, S. Xie, P. Gallagher, Z. Zhang, and Z. Tu. Deeplysupervised nets. arXiv preprint arXiv:1409.5185, 2014.
+[12] J. Long, E. Shelhamer, and T. Darrell. Fully convolutional networks for semantic segmentation. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, pages 3431–3440, 2015.
+[13] Y. Movshovitz-Attias, Q. Yu, M. C. Stumpe, V. Shet, S. Arnoud, and L. Yatziv. Ontological supervision for fine grained classification of street view storefronts. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, pages 1693–1702, 2015.
+[14] R. Pascanu, T. Mikolov, and Y. Bengio. On the difficulty of training recurrent neural networks. arXiv preprint arXiv:1211.5063, 2012.
+[15] D. C. Psichogios and L. H. Ungar. Svd-net: an algorithm that automatically selects network structure. IEEE transactions on neural networks/a publication of the IEEE Neural Networks Council, 5(3):513–515, 1993.
+[16] O. Russakovsky, J. Deng, H. Su, J. Krause, S. Satheesh, S. Ma, Z. Huang, A. Karpathy, A. Khosla, M. Bernstein, et al. Imagenet large scale visual recognition challenge. 2014.
+[17] F. Schroff, D. Kalenichenko, and J. Philbin. Facenet: A unified embedding for face recognition and clustering. arXiv preprint arXiv:1503.03832, 2015.
+[18] K. Simonyan and A. Zisserman. Very deep convolutional networks for large-scale image recognition. arXiv preprint arXiv:1409.1556, 2014.
+[19] I. Sutskever, J. Martens, G. Dahl, and G. Hinton. On the importance of initialization and momentum in deep learning. In Proceedings of the 30th International Conference on Machine Learning (ICML-13), volume 28, pages 1139–1147.JMLR Workshop and Conference Proceedings, May 2013.
+[20] C. Szegedy, W. Liu, Y. Jia, P. Sermanet, S. Reed, D. Anguelov, D. Erhan, V. Vanhoucke, and A. Rabinovich.
+Going deeper with convolutions. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, pages 1–9, 2015.
+[21] T. Tieleman and G. Hinton. Divide the gradient by a running average of its recent magnitude. COURSERA: Neural Networks for Machine Learning, 4, 2012. Accessed: 2015-11-05.
+[22] A. Toshev and C. Szegedy. Deeppose: Human pose estimation via deep neural networks. In Computer Vision and Pattern Recognition (CVPR), 2014 IEEE Conference on, pages 1653–1660. IEEE, 2014.
+[23] N. Wang and D.-Y. Yeung. Learning a deep compact image representation for visual tracking. In Advances in Neural Information Processing Systems, pages 809–817, 2013.
