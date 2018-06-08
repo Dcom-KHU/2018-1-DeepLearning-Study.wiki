@@ -59,6 +59,27 @@ https://arxiv.org/pdf/1512.00567.pdf
 ### 9. Performance on Lower Resolution Input
 @신은섭
 
+비전 네트워트(ex. CNN)의 일반적으로 물체 인식 후 구별하는 곳에 사용된다. Multibox[4]가 그 예시이다. 여기서는 하나의 물체를 담고있는 작은 패치 사이즈의 이미지를 인식하는 것이 사용된다. 이 테스크는 물체가 있는 패치의 중앙점을 찾기 위해 사용된다. 여기서의 도전점은 작은 사이즈의 저해상도 이미지를 올바르게 인식하는 것이다. 
+
+일반적으로 고해상도 인풋을 사용하는 것이 좋은 성능을 냅니다. 그러나 첫번째 레이어의 해상도를 늘리는 것의 효과과 전체 모델의 계산 효과를 비교하여야 합니다. 우리가 모델의 변경 없이 첫레이어의 해상도만 변경이 가능하다면 계산적으로 어려운 테스크를 줄일 수 있을 것입니다. 간단하고 효과적인 방법은 맨 처음 두레이어를 변경하는 것입니다.(STEM Layer)
+
+이에 따라 아래 세가지 실험을 하였습니다.
+1. 299 x 299 이미지, stride 2, 첫번째 레이어 후 maxpool
+2. 151 x 151 이미지, stride 1, 첫번째 레이어 후 maxpool
+3. 79 x 79 이미지, stride 1, 풀링 없음.
+
+위 세가지 실험은 서로 거의 같은 계산 비용이 들어간다. 세번째 네트워크가 아주 조금 비용이 싸다. ImageNet ILSCRC 2012를 사용하여 학습시켰다. 저해상도 네트워크가 트레이닝에 더 오랜시간이 걸렸으나, 최종 결과는 고해상도 네트워크와 비슷했다. 
+
+| Receptive Field Size | Top-1 Accuracy (single frame) |
+| :---: | :---: |
+| 79 x 79 | 75.2% |
+| 151 x 151 | 76.4% |
+| 299 x 299 | 76.6% |  
+
+> Table 2. Comparison of recognition performance when the size of
+the receptive field varies, but the computational cost is constant.
+
+
 ### 10. Experimental Results and Comparisons
 @신은섭
 
