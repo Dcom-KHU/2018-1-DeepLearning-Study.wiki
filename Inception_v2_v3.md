@@ -99,5 +99,18 @@ the receptive field varies, but the computational cost is constant.
 > Table 3. Single crop experimental results comparing the cumulative effects on the various contributing factors. We compare our numbers with the best published single-crop inference for Ioffe at al [7]. For the “Inception-v2” lines, the changes are cumulative and each subsequent line includes the new change in addition to
 the previous ones. The last line is referring to all the changes is what we refer to as “Inception-v3” below. Unfortunately, He etal [6] reports the only 10-crop evaluation results, but not single crop results, which is reported in the Table 4 below.
 
+| Network | Corps<br>Evaluated | Top-5<br>Error |Top-1<br>Error | 
+| --- | --- | --- | --- |
+| GoogLeNet[20] | 10 | - | 9.15% |
+| GoogLeNet[20] | 144 | - | 7.89% |
+| VGG[18] | - | 24.4% | 6.8% |
+| BN-Inception [7] | 144 | 22% | 5.82% |
+|PReLU [6] | 10 | 24.27% | 7.38% |
+| PReLU [6] | - | 21.59% | 5.71% |
+| Inception-v3 | 12 | 19.47% | 4.48%|
+| Inception-v3 | 144 | **18.77%** | **4.2%** |
+> Table 4. Single-model, multi-crop experimental results comparing the cumulative effects on the various contributing factors. We compare our numbers with the best published single-model inference
+results on the ILSVRC 2012 classification benchmark.
+
 ### 11. Conclusions
 @신은섭
