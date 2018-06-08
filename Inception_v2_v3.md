@@ -83,11 +83,11 @@ the receptive field varies, but the computational cost is constant.
 ### 10. Experimental Results and Comparisons
 @신은섭
 
-표3은 우리가 제안한 모델의 실험 결과를 나타냅니다.
-각 Inception-v2는 위 줄에서 실행한 모델에서 추가된 변화를 제목으로 써놓았습니다. 
-Label Smoothing은 Section7에서 설명하였습니다.
-Factorized 7 x 7은 첫 7 x 7 레이어의 펙토라이징을 3 x 3으로 변환 한 것입니다.
-BN-auxiliary는 auxiliary classifier에서 Convolution에서 뿐만 아니라 Fully Connected Layer에도 BN을 적용한 것입니다.
+표3은 우리가 제안한 모델의 실험 결과를 나타낸다.
+각 Inception-v2는 위 줄에서 실행한 모델에서 추가된 변화를 제목으로 써놓았다. 
+Label Smoothing은 Section7에서 설명하였다.
+Factorized 7 x 7은 첫 7 x 7 레이어의 펙토라이징을 3 x 3으로 변환 한 것이다.
+BN-auxiliary는 auxiliary classifier에서 Convolution에서 뿐만 아니라 Fully Connected Layer에도 BN을 적용한 것이다.
 
 | Network | Top-1<br>Error | Top-5<br>Error | Cost<br>Bn Ops |
 | --- | --- | --- | --- |
