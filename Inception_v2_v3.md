@@ -49,12 +49,51 @@ https://arxiv.org/pdf/1512.00567.pdf
 
 ### 6. Inception-v2
 @박진형
+-ILSVRC 2012 classification 에서 사용했던것보다 더 나은 performance로 새로운구조를 구성했다.
+
+- 7x7 컨볼루션을 3.1에서 언급한 것과 똑같은 아이디어로 만들어진 3x3 컨볼루션 3개로 구성했다.
+
+- 네트워크의 inception part 에는 ,3개의 전부터 써오던 35x35의 288필터 inception  module 이 있다.
+ 이걸 5장에서 설명했던 그리드 줄이기 기술을 이용해서 17x17 768 필터로 줄.인.다.
+
+- 그리고 figure 5 에서 묘사된 factorized inception 모듈 5개가 그 예시이다.
+
+-Inception-v2는 figure10 에서 다뤘던 그리드 줄이기 기술을 이용해서 8x8x1280 그리드로 줄여졌다.
+
+-가장 조잡한 결과를 냈던 8x8 레벨에서는 figure6에서 묘사한 두개의 inception module을 넣었다.
+
+- 자세한 네트워크의 구조나 인셉션모듈 안의 필터뱅크사이즈는 model.txt 파일 안에 넣어놨다.
+
+-table 1은 제안된 네트워크의 틀이다.
+
+-우리는 컨벌루션으로 그리드 사이즈를 유지하기 위해 0-padding 을 사용했다. 그리고 이 0padding은 다른 inception module 에서도 그리드 사이즈를 줄이지 않기 위해 쓰인다.
+
+-우리는 네트워크의 질이 variation을 안정화하는데 관련이 있다는 것을 알아냈다.
+
+-비록 우리의 네트워크가 42 layer 깊이로 이루어 져있지만 우리의 cost는 GoogLeNet보다 2.5밖에 안 높고  여전히 VGGNet보다 효율적이다.
+
 
 ### 7. Model Regularization via Label Smoothing
 @박진형
 
+-(역자::classifier를 트레이닝 도중 label- dropout의 marginalized effect를 측정함으로써 정규화 하는 메커니즘을 설명하는 단원입니다.)
+
+-각각의 training example x에서 우리의 모델은 각각의 label k 의 확률을 계산한다.
+
+- Cross-entropy loss는 logits과는 차별화된 모델로 이걸 사용함으써 deep모델에 기울기(gradient) 트레이닝을 쓸 수 있게 되었다.
+기울기(gradient)는 -1과 1사이의 더 쉬운 형식을 띈다.
+
+
 ### 8. Training Methodology
 @박진형
+-지금까지는 텐서플로에 있는 랜덤 기울기(stochastic gradient)를 이용해 네트워크를 훈련시켰다.
+
+
+- RMSProp 을 이용했을 때 가장 좋은 결과가 나왔다.(Neural network의 weight을 조절하는 과정에는 보통 ‘Gradient Descent’ 라는 방법을 사용한다.이는 네트워크의 parameter들을 θ라고 했을 때, 네트워크에서 내놓는 결과값과 실제 결과값 사이의 차이를 정의하는 함수 Loss function J(θ)의 값을 최소화하기 위해 기울기(gradient) ∇θJ(θ)를 이용하는 방법이다. )
+
+-learning rate 는 0.94를 사용 했다.
+- gradient clipping 할 때 threshold 를 2.0 으로 했더니 training 안정화 할 때 유용했다.
+
 
 ### 9. Performance on Lower Resolution Input
 @신은섭
