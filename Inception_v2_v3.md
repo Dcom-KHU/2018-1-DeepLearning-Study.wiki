@@ -25,9 +25,15 @@ https://arxiv.org/pdf/1512.00567.pdf
 4. 네트워크를 늘릴 때, 네트워크의 깊이와 넓이를 동등하게 늘려나가야 한다.
 - 위 네 가지가 절대적으로 옳은 것은 아니며 상황에 따라 현명하게 사용해야 한다.
 ### 3. Factorizing Convolutions with Large Filter Size
-#### 3-1.
-#### 3-2.
 @이유혁
+#### 3-1. Factorization into smaller convolutions
+![](https://user-images.githubusercontent.com/37439276/41146921-e63bba84-6b3f-11e8-9605-aaf9e89bc437.png)
+![](https://user-images.githubusercontent.com/37439276/41146926-efc7e104-6b3f-11e8-83cd-6685497f2b07.png)
+#### 3.2. Spatial Factorization into Asymmetric Convolutions
+![](https://user-images.githubusercontent.com/37439276/41146930-f30d27a2-6b3f-11e8-8416-36608f085fbd.png)
+
+![](https://user-images.githubusercontent.com/37439276/41146937-f65ffe0c-6b3f-11e8-9f7c-f594f7584d0a.png)
+![](https://user-images.githubusercontent.com/37439276/41146967-07325e82-6b40-11e8-8bbb-1856e5630a14.png)
 
 ### 4. Utility of Auxiliary Classifiers
 @윤영빈
